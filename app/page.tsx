@@ -6,12 +6,12 @@ const P = "+201117322733"
 const PD = "0111 732 2733"
 const PI = "01117322733"
 const WN = "201117322733"
-const WK = "YOUR_WEB3FORMS_KEY_HERE"
+const WK = "2c38c951-d47c-4dce-9436-2bae1a7be722"
 
 const PHONE = P
 const WA = `https://wa.me/${WN}`
 const WEB3_KEY = WK
-const CC_EMAIL = "apkzoz85@gmail.com"
+const CC_EMAIL = "info@nurlinebrokerage.com"
 
 const STATS = [
   { val: "294", label: "فدان" },
